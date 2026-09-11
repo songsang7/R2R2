@@ -26,4 +26,7 @@ For other installation methods or detailed troubleshooting, please refer to the 
 
 ## Acknowledgement
 * This project is heavily based on the official codebase of [SimbaV2](https://github.com/DAVIAN-Robotics/SimbaV2). We express our deepest gratitude to the Davian Robotics team for open-sourcing their high-quality code.
+
 * This project is licensed under the Apache License 2.0, adhering to the original license of SimbaV2.
+
+* The authors gratefully acknowledge the support from the NVIDIA Academic Grant Program.
